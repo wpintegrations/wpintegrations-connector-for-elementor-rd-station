@@ -1,6 +1,6 @@
 {
 	"name": "wpintegrations-connector-for-elementor-rd-station",
-	"version": "1.0.1",
+	"version": "1.0.3",
 	"private": true,
 	"description": "Admin app for the WPIntegrations Form Connector for Elementor and RD Station",
 	"scripts": {

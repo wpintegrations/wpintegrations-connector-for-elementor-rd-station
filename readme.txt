@@ -4,7 +4,7 @@ Tags: rd station, elementor, leads, forms, conversions
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -119,6 +119,9 @@ The **Logs** tab shows every delivery with the full request and response.
 5. Settings: connect your RD Station Marketing app, and choose how long delivery logs are kept.
 
 == Changelog ==
+
+= 1.0.3 =
+* Tweak: a short line in the field map, and in the log after a failed delivery, says what the Pro version adds there.
 
 = 1.0.2 =
 * The saved Client Secret now shows its last characters, so you can tell which one is saved.
