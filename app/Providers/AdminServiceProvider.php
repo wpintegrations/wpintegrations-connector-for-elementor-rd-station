@@ -8,6 +8,7 @@
 namespace WPIntegrations\ElementorRdStation\Providers;
 
 use WPIntegrations\ElementorRdStation\Core\ServiceProvider;
+use WPIntegrations\ElementorRdStation\Services\ReviewPrompt;
 
 defined( 'ABSPATH' ) || exit;
 
@@ -188,11 +189,12 @@ final class AdminServiceProvider extends ServiceProvider {
 
 		return 'window.wpi_erdsBoot = ' . wp_json_encode(
 			array(
-				'restUrl' => esc_url_raw( rest_url( WPI_ERDS_REST_NS ) ),
-				'nonce'   => wp_create_nonce( 'wp_rest' ),
-				'version' => WPI_ERDS_VERSION,
-				'tab'     => $tab,
-				'tabUrls' => $tab_urls,
+				'restUrl'   => esc_url_raw( rest_url( WPI_ERDS_REST_NS ) ),
+				'nonce'     => wp_create_nonce( 'wp_rest' ),
+				'version'   => WPI_ERDS_VERSION,
+				'tab'       => $tab,
+				'tabUrls'   => $tab_urls,
+				'askReview' => $this->app->make( ReviewPrompt::class )->is_due(),
 			)
 		) . ';';
 	}

@@ -41,6 +41,7 @@ delete_option( 'wpi_erds_settings' );
 delete_option( 'wpi_erds_version' );
 delete_option( 'wpi_erds_migrations' );
 delete_option( 'wpi_erds_recent_shapes' );
+delete_option( 'wpi_erds_review_dismissed' );
 
 // Transients: the form-scan cache, plus RD Station field lists swept by prefix.
 delete_transient( 'wpi_erds_elementor_forms' );

@@ -10,6 +10,7 @@ use WPIntegrations\ElementorRdStation\Http\Controllers\FlowController;
 use WPIntegrations\ElementorRdStation\Http\Controllers\LogController;
 use WPIntegrations\ElementorRdStation\Http\Controllers\MetaController;
 use WPIntegrations\ElementorRdStation\Http\Controllers\OAuthController;
+use WPIntegrations\ElementorRdStation\Http\Controllers\ReviewController;
 use WPIntegrations\ElementorRdStation\Http\Controllers\SettingsController;
 
 defined( 'ABSPATH' ) || exit;
@@ -39,6 +40,8 @@ return static function ( WPIntegrations\ElementorRdStation\Http\Router $router )
 	$router->get( '/logs', array( LogController::class, 'index' ) );
 	$router->post( '/logs/delete', array( LogController::class, 'destroy' ) );
 	$router->post( '/logs/clear', array( LogController::class, 'clear' ) );
+
+	$router->post( '/review/dismiss', array( ReviewController::class, 'dismiss' ) );
 
 	$router->get( '/settings', array( SettingsController::class, 'show' ) );
 	$router->post( '/settings', array( SettingsController::class, 'update' ) );

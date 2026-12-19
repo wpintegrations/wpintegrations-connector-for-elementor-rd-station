@@ -3,7 +3,7 @@
  * Plugin Name:       WPIntegrations Form Connector for Elementor and RD Station
  * Plugin URI:        https://wpintegrations.net/plugins/connect-elementor-forms-to-rd-station/
  * Description:       Send Elementor Pro form submissions to RD Station Marketing as conversion events, with field mapping, LGPD consent and lead attribution. Not affiliated with Elementor or RD Station.
- * Version:           1.0.3
+ * Version:           1.0.4
  * Requires at least: 6.2
  * Requires Plugins:  elementor
  * Requires PHP:      7.4
@@ -47,7 +47,7 @@ if ( $wpi_erds_pro_alive ) {
 	return;
 }
 
-define( 'WPI_ERDS_VERSION', '1.0.3' );
+define( 'WPI_ERDS_VERSION', '1.0.4' );
 define( 'WPI_ERDS_FILE', __FILE__ );
 define( 'WPI_ERDS_PATH', plugin_dir_path( __FILE__ ) );
 define( 'WPI_ERDS_URL', plugin_dir_url( __FILE__ ) );
